@@ -13,12 +13,19 @@ namespace LinQ_02
             //Console.WriteLine($"Total Units in Stock: {totalUnitsInStock}");
             #endregion 
 
+            #region @11
+            //// 11. Find the CHEAPEST and MOST EXPENSIVE product prices
+            //var cheapestPrice = Source.ProductList.MinBy(p => p.UnitPrice);
+            //var mostExpensivePrice = Source.ProductList.MaxBy(p => p.UnitPrice);
+            //Console.WriteLine($"Cheapest: {cheapestPrice}");
+            //Console.WriteLine($"Most Expensive: {mostExpensivePrice}");
+            #endregion
 
-            // 11. Find the CHEAPEST and MOST EXPENSIVE product prices
-            var cheapestPrice = Source.ProductList.MinBy(p => p.UnitPrice);
-            var mostExpensivePrice = Source.ProductList.MaxBy(p => p.UnitPrice);
-            Console.WriteLine($"Cheapest: {cheapestPrice}");
-            Console.WriteLine($"Most Expensive: {mostExpensivePrice}");
+
+
+            // 16. Get the first product whose price is greater than $50
+            var FirstOver50 = Source.ProductList.First(p => p.UnitPrice > 50);
+            Console.WriteLine(FirstOver50.ProductName);
         }
     }
 }
