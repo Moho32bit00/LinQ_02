@@ -39,9 +39,17 @@ namespace LinQ_02
 
 
             #region @1
-            // 1. Get top 3 most expensive products
-            var Top03 = Source.ProductList.OrderBy(x => x.UnitPrice).Take(3).ToList();
-            #endregion 
+            //1.Get top 3 most expensive products
+           var Top03 = Source.ProductList.OrderBy(x => x.UnitPrice).Take(3)
+            if (Top03 == null)
+            {
+                Console.WriteLine("top 3 .");
+            }
+            else { Console.WriteLine(Top03); }
+            #endregion
+
+
+
         }
     }
 }
