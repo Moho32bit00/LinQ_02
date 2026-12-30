@@ -29,12 +29,19 @@ namespace LinQ_02
 
             #region @17
             // 17. Try to get the first product with a price > $500 (returns null instead of throwing)
-            var FirstOver500 = Source.ProductList.FirstOrDefault(p => p.UnitPrice > 500);
-            if (FirstOver500 == null)
-            {
-                Console.WriteLine("No product found .");
-            }else { Console.WriteLine(FirstOver500); }
+            //var FirstOver500 = Source.ProductList.FirstOrDefault(p => p.UnitPrice > 500);
+            //if (FirstOver500 == null)
+            //{
+            //    Console.WriteLine("No product found .");
+            //}else { Console.WriteLine(FirstOver500); }
             #endregion
+
+
+
+            #region @1
+            // 1. Get top 3 most expensive products
+            var Top03 = Source.ProductList.OrderBy(x => x.UnitPrice).Take(3).ToList();
+            #endregion 
         }
     }
 }
